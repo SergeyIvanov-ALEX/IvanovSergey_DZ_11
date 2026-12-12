@@ -1,0 +1,3 @@
+timestamp,ComputerName,ClientIP,domain,QueryType,ResponseCode,body
+2016-08-29 10:17:12,wkstn01.waynecorpinc.local,192.168.1.77,ajd92jd9d.com,A,NOERROR,DNS query executed for ajd92jd9d.com type A from 192.168.1.77
+2016-08-29 10:20:30,wkstn02.waynecorpinc.local,192.168.1.88,c2.maliciousdomain.com,A,NOERROR,DNS beaconing suspected for c2.maliciousdomain.com

@@ -1,0 +1,22 @@
+timestamp,ComputerName,EventID,event_label,Account_Name,New_Process_Name,Process_Name
+2016-08-28 16:02:21,we3436srv.waynecorpinc.local,4688,4688: Создание нового процесса,we3436srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,
+2016-08-28 16:02:20,we5878srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we5878srv$', 'we5878srv$']",,C:\Windows\System32\svchost.exe
+2016-08-28 16:02:20,we3997srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we3997srv$', 'we3997srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+2016-08-28 16:02:20,we9269srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we9269srv$', 'we9269srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+2016-08-28 16:02:20,we5689srv.waynecorpinc.local,4688,4688: Создание нового процесса,"['we5689srv$', '-']",C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,
+2016-08-28 16:02:20,we1662srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we1662srv$', 'we1662srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+2016-08-28 16:02:20,we3652srv.waynecorpinc.local,4688,4688: Создание нового процесса,we3652srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,
+2016-08-28 16:02:19,we7006srv.waynecorpinc.local,4688,4688: Создание нового процесса,we7006srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,
+2016-08-28 16:02:19,we8229srv.waynecorpinc.local,4688,4688: Создание нового процесса,"['we8229srv$', '-']",C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,
+2016-08-28 16:02:19,we8592srv.waynecorpinc.local,4688,4688: Создание нового процесса,"['we8592srv$', '-']",C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,
+2016-08-28 16:02:19,we9390srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we9390srv$', 'we9390srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+2016-08-28 16:02:18,we9054srv.waynecorpinc.local,4688,4688: Создание нового процесса,we9054srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,
+2016-08-28 16:02:18,we9390srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we9390srv$', 'we9390srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+2016-08-28 16:02:18,we2419srv.waynecorpinc.local,4688,4688: Создание нового процесса,we2419srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,
+2016-08-28 16:02:17,we8018srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we8018srv$', 'we8018srv$']",,C:\Windows\System32\svchost.exe
+2016-08-28 16:02:17,we7075srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we7075srv$', 'we7075srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+2016-08-28 16:02:17,we4837srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we4837srv$', 'we4837srv$']",,C:\Windows\System32\svchost.exe
+2016-08-28 16:02:17,we1159srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we1159srv$', 'we1159srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+2016-08-28 16:02:17,we3134srv.waynecorpinc.local,4688,4688: Создание нового процесса,we3134srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,
+2016-08-28 16:02:17,we8670srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we8670srv$', 'we8670srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe
+2016-08-28 16:02:17,we7887srv.waynecorpinc.local,4703,4703: Изменение прав пользователя (Token Right),"['we7887srv$', 'we7887srv$']",,C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.10586.486_none_7640e086266ea227\TiWorker.exe

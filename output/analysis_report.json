@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-12T18:11:58",
+  "suspicious_winevent_total": 21,
+  "suspicious_dns_total": 2,
+  "top10_winevent": [
+    {
+      "event": "4703: Изменение прав пользователя (Token Right)",
+      "count": 12,
+      "source": "WinEventLog"
+    },
+    {
+      "event": "4688: Создание нового процесса",
+      "count": 9,
+      "source": "WinEventLog"
+    }
+  ],
+  "top10_dns": [
+    {
+      "event": "ajd92jd9d.com",
+      "count": 1,
+      "source": "DNS"
+    },
+    {
+      "event": "c2.maliciousdomain.com",
+      "count": 1,
+      "source": "DNS"
+    }
+  ]
+}
